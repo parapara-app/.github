@@ -1,11 +1,14 @@
-## Try
-<!-- What the user can do once this PR is merged. First one scene for the whole PR (situation → what the user does → what the user sees, with real values), then a list of the details under it. Not the units' TRY lines stacked up -->
+## Before
+<!-- What the user does today and what comes out. One scene with real values, one or two lines. Not the units' BEFORE lines stacked up -->
+
+## After
+<!-- The same action once the whole PR is merged, and what comes out. One scene, one or two lines -->
 
 ## What
-<!-- The sentences under the plan heading. Whole sentences ending in a verb, for a reader who has never seen the plan: what happens, when, and what comes out -->
+<!-- The sentences under the plan heading: what was changed to get from Before to After, repeating neither. Whole sentences ending in a verb, for a reader who has never seen the plan -->
 
 ## Review order
-<!-- One Shape per data flow, titled `Shape N. <when it runs>: <what it does>`. In a text fence, from the outermost entry to the external command or file at the bottom, one `→ path Function: what it does` per line; indent two spaces for a function the line above calls, move back two on return. Then "Why": only what no Shape shows. No per-file list: with several commits it turns into an index. A 📄 PR is merged after reading only the code these lines point at, so point exactly -->
+<!-- First a Files list: one line per file, `path:first changed line (+N -M): what the file is`, and under it what this PR did to it. Four or more files of more than one kind are split under `Runs` (what runs in production, outermost layer first), `Checks` (tests, hurl) and `Docs` (specs, docs), each with its counts added up. Then one Shape per data flow, titled `Shape N. <when it runs>: <what it does>`: from the outermost entry to the external command or file at the bottom, one `→ path Function: what it does` per line, indented two spaces for a function the line above calls. Then "Why": only what no Shape shows. A 📄 PR is merged after reading only the code these lines point at, so point exactly -->
 
 ## Risks
 <!-- What could break -->
@@ -15,14 +18,17 @@
 
 ---
 
-## Try
-<!-- 이 PR이 합쳐지면 유저가 무엇을 할 수 있게 되는지. 먼저 PR 전체를 장면 하나로(상황 → 유저가 하는 일 → 유저 눈에 보이는 것, 실제 값으로), 그 밑에 세부를 목록으로. 유닛 TRY를 모아 붙이지 않는다 -->
+## Before
+<!-- 쓰는 사람이 지금 하는 일과 나오는 것. 실제 값으로 장면 하나, 한두 줄. 유닛 BEFORE를 모아 붙이지 않는다 -->
+
+## After
+<!-- PR 전체가 합쳐진 뒤 같은 일을 했을 때 나오는 것. 장면 하나, 한두 줄 -->
 
 ## What
-<!-- 계획 제목 밑 문장. 계획을 본 적 없는 사람에게, 동사로 끝나는 문장으로: 무엇이 언제 일어나고 무엇이 남는지 -->
+<!-- 계획 제목 밑 문장: Before에서 After로 가려고 무엇을 바꿨는지. 두 칸을 되풀이하지 않는다. 계획을 본 적 없는 사람에게, 동사로 끝나는 문장으로 -->
 
 ## Review order
-<!-- 데이터 흐름마다 Shape 하나, 제목은 `Shape N. <언제 도는지>: <무엇을 하는지>`. text 펜스에 맨 바깥 입구부터 맨 아래 외부 명령이나 파일까지, 한 줄에 `→ 경로 함수: 하는 일` 하나. 윗줄 함수가 부르는 함수는 두 칸 들여쓰고, 돌아오면 두 칸 당긴다. 그 밑에 「Why」: 어느 Shape에도 안 보이는 것만. 파일별 목록은 없다: 커밋이 여러 개면 목차가 된다. 📄 PR은 여기가 가리키는 코드만 읽고 합치니 정확히 가리킨다 -->
+<!-- 맨 앞에 Files 목록: 파일마다 `경로:처음 바뀐 줄 (+N -M): 그 파일이 무엇인지` 한 줄, 그 밑에 이 PR이 그 파일에 한 일. 종류가 둘 이상인 파일이 넷 이상이면 `Runs`(운영에서 도는 것, 바깥 층부터) · `Checks`(테스트, hurl) · `Docs`(스펙, 문서)로 나누고 묶음마다 줄 수를 더한다. 그다음 데이터 흐름마다 Shape 하나, 제목은 `Shape N. <언제 도는지>: <무엇을 하는지>`: 맨 바깥 입구부터 맨 아래 외부 명령이나 파일까지, 한 줄에 `→ 경로 함수: 하는 일` 하나, 윗줄 함수가 부르는 함수는 두 칸 들여쓴다. 그 밑에 「Why」: 어느 Shape에도 안 보이는 것만. 📄 PR은 여기가 가리키는 코드만 읽고 합치니 정확히 가리킨다 -->
 
 ## Risks
 <!-- 깨질 수 있는 것 -->
